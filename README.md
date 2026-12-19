@@ -1,4 +1,4 @@
-# Storefront template
+# OpenShop: open-source Shopify alternative
 
 An open-source clothing store you can run as your own: a fast storefront with a Shopify-style one-page checkout, and an admin with orders, products, customers, themes and settings. Built with Next.js (App Router), React 19 and Tailwind CSS. It runs on the backend you prefer: **PocketBase**, **Supabase** or **SQLite**.
 
